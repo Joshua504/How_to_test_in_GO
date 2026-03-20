@@ -1,3 +1,3 @@
 module learning_go.com/hello
 
-go 1.22.2
+go 1.26
